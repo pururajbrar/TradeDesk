@@ -1,0 +1,14 @@
+{
+  "name": "tradedesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TradeDesk - full-stack MERN stock trading platform with a landing site, trading dashboard and REST API.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix dashboard && npm install --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "backend": "npm run dev --prefix backend",
+    "dashboard": "npm start --prefix dashboard",
+    "frontend": "npm start --prefix frontend",
+    "build": "npm run build --prefix dashboard && npm run build --prefix frontend"
+  }
+}

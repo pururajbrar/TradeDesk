@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="80" viewBox="0 0 340 80" role="img" aria-label="TradeDesk">
+  <rect x="4" y="14" width="52" height="52" rx="12" fill="#4D0E12"/>
+  <path d="M18 30h24v6H33v22h-6V36H18z" fill="#F5EFC6"/>
+  <text x="74" y="55" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#231815">Trade<tspan fill="#4D0E12">Desk</tspan></text>
+</svg>
